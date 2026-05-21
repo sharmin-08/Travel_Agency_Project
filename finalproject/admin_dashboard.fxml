@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="482.0" prefWidth="632.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.finalproject.controller.AdminDashboardController">
+   <children>
+      <Separator layoutX="136.0" layoutY="14.0" orientation="VERTICAL" prefHeight="459.0" prefWidth="0.0" />
+      <Separator layoutX="6.0" layoutY="50.0" prefHeight="8.0" prefWidth="131.0" />
+      <Label layoutX="32.0" layoutY="172.0" onMouseClicked="#settingAction">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Separator layoutX="7.0" layoutY="425.0" prefHeight="8.0" prefWidth="131.0" />
+      <Label layoutX="144.0" layoutY="16.0" text="Dashboard">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="142.0" layoutY="42.0" text="Welcome back,Admin" textFill="#650643">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Label>
+      <Separator layoutX="138.0" layoutY="425.0" prefHeight="8.0" prefWidth="483.0" />
+      <TextArea focusTraversable="false" layoutX="149.0" layoutY="79.0" prefHeight="85.0" prefWidth="99.0" />
+      <TextArea focusTraversable="false" layoutX="266.0" layoutY="79.0" prefHeight="85.0" prefWidth="99.0" />
+      <TextArea focusTraversable="false" layoutX="381.0" layoutY="79.0" prefHeight="85.0" prefWidth="99.0" />
+      <TextArea focusTraversable="false" layoutX="492.0" layoutY="79.0" prefHeight="85.0" prefWidth="99.0" />
+      <Label layoutX="167.0" layoutY="94.0" text="Total" textFill="#824b08">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+      <Label layoutX="164.0" layoutY="109.0" text="Bookings" textFill="#824b08">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+      <Label layoutX="167.0" layoutY="135.0" />
+      <Label fx:id="todayBookLabel" layoutX="170.0" layoutY="130.0" text="****">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+      <Label layoutX="283.0" layoutY="99.0" />
+      <Label layoutX="283.0" layoutY="94.0" text="Today's" textFill="#21700d">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+      <Label layoutX="283.0" layoutY="109.0" text="income" textFill="#21700d">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+      <Label fx:id="todatIncomLabel" layoutX="288.0" layoutY="130.0" text="***">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+      <Label layoutX="397.0" layoutY="93.0" text="Monthly " textFill="#746f0a">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+      <Label layoutX="397.0" layoutY="111.0" text="income" textFill="#746f0a">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+      <Label fx:id="monthlyIncomeLabel" layoutX="401.0" layoutY="133.0" text="****">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="514.0" layoutY="92.0" text="Active " textFill="#550657">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="514.0" layoutY="110.0" text="Customer" textFill="#550657">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="activCustomerLabel" layoutX="524.0" layoutY="130.0" text="****">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="167.0" fitWidth="139.0" layoutX="-2.0" layoutY="-5.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../Gemini_Generated_Image_w0ur8fw0ur8fw0ur.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="150.0" fitWidth="139.0" layoutX="-2.0" layoutY="118.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../Gemini_Generated_Image_w0ur8fw0ur8fw0ur.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="150.0" fitWidth="139.0" layoutX="-2.0" layoutY="237.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../Gemini_Generated_Image_w0ur8fw0ur8fw0ur.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="150.0" fitWidth="139.0" layoutX="-2.0" layoutY="361.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../Gemini_Generated_Image_w0ur8fw0ur8fw0ur.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="9.0" layoutY="21.0" text="RoameWild Travel " textFill="#190a0a">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="18.0" layoutY="41.0" text="Admin portal" textFill="#aa1384" />
+      <Separator layoutX="-27.0" layoutY="27.0" prefHeight="67.0" prefWidth="166.0" />
+      <Label layoutX="18.0" layoutY="86.0" text="Dashboard">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="18.0" layoutY="111.0" onMouseClicked="#bookingAction" text="Bookings">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="18.0" layoutY="135.0" onMouseClicked="#customerAction" text="Customers">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="21.0" layoutY="161.0" onMouseClicked="#packageAction" text="Packages">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="23.0" layoutY="182.0" onMouseClicked="#settingAction" text="Settings">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Button layoutX="23.0" layoutY="449.0" mnemonicParsing="false" onAction="#singOutButton" text="Sign out" />
+   </children>
+</AnchorPane>

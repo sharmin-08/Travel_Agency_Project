@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Accordion?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.finalproject.controller.ProfileController">
+   <children>
+      <Label layoutX="14.0" layoutY="14.0" text="Profile Settings">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="14.0" layoutY="39.0" text="Manage your profile Information" />
+      <Label layoutX="409.0" layoutY="102.0" text="Last Name" />
+      <TextField fx:id="LastNameField" focusTraversable="false" layoutX="409.0" layoutY="119.0" prefHeight="25.0" prefWidth="158.0" />
+      <Label layoutX="206.0" layoutY="98.0" text="First Name" />
+      <TextField fx:id="firstNameField" focusTraversable="false" layoutX="206.0" layoutY="115.0" prefHeight="25.0" prefWidth="167.0" />
+      <TextField fx:id="addressField" focusTraversable="false" layoutX="206.0" layoutY="240.0" prefHeight="25.0" prefWidth="359.0" />
+      <Label layoutX="409.0" layoutY="158.0" text="Phone" />
+      <TextField fx:id="phoneField" focusTraversable="false" layoutX="409.0" layoutY="175.0" prefHeight="25.0" prefWidth="158.0" />
+      <Label layoutX="206.0" layoutY="158.0" text="Email" />
+      <TextField fx:id="emailField" focusTraversable="false" layoutX="206.0" layoutY="175.0" prefHeight="25.0" prefWidth="167.0" />
+      <Label layoutX="206.0" layoutY="215.0" text="Address" />
+      <Label layoutX="206.0" layoutY="279.0" text="Nid Number" />
+      <TextField fx:id="nidField" focusTraversable="false" layoutX="206.0" layoutY="296.0" prefHeight="25.0" prefWidth="167.0" />
+      <Button layoutX="541.0" layoutY="14.0" mnemonicParsing="false" onAction="#backButton" text="back" />
+      <Label layoutX="195.0" layoutY="58.0" text="Personal Information">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="195.0" layoutY="75.0" text="Update your personal Information">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Label>
+      <Label layoutX="181.0" layoutY="341.0" text="Note:">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font></Label>
+      <Label layoutX="220.0" layoutY="342.0" text="All fields must be filled up." />
+      <Button layoutX="533.0" layoutY="358.0" mnemonicParsing="false" onAction="#saveButton" text="Save " />
+      <Label layoutX="401.0" layoutY="277.0" text="Emergency Contact" />
+      <TextField fx:id="contactField" focusTraversable="false" layoutX="401.0" layoutY="294.0" prefHeight="25.0" prefWidth="167.0" />
+      <Accordion />
+      <Separator layoutX="184.0" layoutY="338.0" prefHeight="3.0" prefWidth="399.0" />
+      <Separator layoutX="182.0" layoutY="55.0" prefHeight="3.0" prefWidth="399.0" />
+      <Separator layoutX="180.0" layoutY="55.0" orientation="VERTICAL" prefHeight="285.0" prefWidth="10.0" />
+      <Separator layoutX="581.0" layoutY="55.0" orientation="VERTICAL" prefHeight="285.0" prefWidth="3.0" />
+   </children>
+</AnchorPane>
